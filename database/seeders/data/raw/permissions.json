@@ -1,0 +1,26 @@
+[
+  {
+    "name": "admin:all",
+    "description": "Vollzugriff (Admin)"
+  },
+  {
+    "name": "profile:read",
+    "description": "Profile lesen"
+  },
+  {
+    "name": "profile:write",
+    "description": "Profile bearbeiten"
+  },
+  {
+    "name": "goal-agreement:create",
+    "description": "Zielvereinbarungen erstellen"
+  },
+  {
+    "name": "goal-agreement:read",
+    "description": "Zielvereinbarungen lesen"
+  },
+  {
+    "name": "goal-agreement:write",
+    "description": "Zielvereinbarungen bearbeiten"
+  }
+]

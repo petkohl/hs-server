@@ -1,0 +1,72 @@
+[
+  {
+    "iso_code": "de",
+    "title_de": "Deutsch",
+    "title_en": "German"
+  },
+  {
+    "iso_code": "en",
+    "title_de": "Englisch",
+    "title_en": "English"
+  },
+  {
+    "iso_code": "fr",
+    "title_de": "Französisch",
+    "title_en": "French"
+  },
+  {
+    "iso_code": "it",
+    "title_de": "Italienisch",
+    "title_en": "Italian"
+  },
+  {
+    "iso_code": "es",
+    "title_de": "Spanisch",
+    "title_en": "Spanish"
+  },
+  {
+    "iso_code": "pt",
+    "title_de": "Portugiesisch",
+    "title_en": "Portuguese"
+  },
+  {
+    "iso_code": "pl",
+    "title_de": "Polnisch",
+    "title_en": "Polish"
+  },
+  {
+    "iso_code": "tr",
+    "title_de": "Türkisch",
+    "title_en": "Turkish"
+  },
+  {
+    "iso_code": "ar",
+    "title_de": "Arabisch",
+    "title_en": "Arabic"
+  },
+  {
+    "iso_code": "ru",
+    "title_de": "Russisch",
+    "title_en": "Russian"
+  },
+  {
+    "iso_code": "zh",
+    "title_de": "Chinesisch",
+    "title_en": "Chinese"
+  },
+  {
+    "iso_code": "ko",
+    "title_de": "Koreanisch",
+    "title_en": "Korean"
+  },
+  {
+    "iso_code": "ja",
+    "title_de": "Japanisch",
+    "title_en": "Japanese"
+  },
+  {
+    "iso_code": "hi",
+    "title_de": "Hindi",
+    "title_en": "Hindi"
+  }
+]

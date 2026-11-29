@@ -1,0 +1,11 @@
+[
+  { "title": "LinkedIn", "base_url": "https://www.linkedin.com/" },
+  { "title": "Xing", "base_url": "https://www.xing.com/" },
+  { "title": "GitHub", "base_url": "https://github.com/" },
+  { "title": "Twitter / X", "base_url": "https://twitter.com/" },
+  { "title": "Instagram", "base_url": "https://www.instagram.com/" },
+  { "title": "YouTube", "base_url": "https://www.youtube.com/" },
+  { "title": "Facebook", "base_url": "https://www.facebook.com/" },
+  { "title": "Homepage", "base_url": "https://" },
+  { "title": "Other", "base_url": "https://" }
+]

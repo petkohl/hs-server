@@ -1,0 +1,11 @@
+config.env
+node_modules/
+coverage/
+static/
+uploads/
+.git
+.DS_Store
+.vscode
+
+mockdata.json
+mockdata_small.json
